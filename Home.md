@@ -1,1 +1,8 @@
-Welcome to the pruebas-automatizadas-e2e-grupo4 wiki!
+### Integrantes:
+* Alejandro Farfán
+
+* Ana Castillo
+
+* Leonardo Garzón
+
+* Oscar Ortiz
