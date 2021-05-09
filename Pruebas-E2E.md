@@ -6,13 +6,21 @@
 * Fácil configuración
 * Ejecución de las pruebas relativamente rápida
 * Interfaz gráfica que facilita la ejecución de las pruebas y ver mientras se ejecutan
-* Soporta modo headless
+* Soporta modo _headless_
+* Curva de aprendizaje favorable para el usuario (_tester_)
+* Navegación entre los diferentes estados y etapas de las pruebas, incluyendo _snapshots_
+* Es un paquete de npm, por lo cual es muy sencilla su instalación
 
 **Contras**
 * Solo soporta lenguaje JavaScript
 * No soporta pruebas en móviles, solo en web y en un único navegador
 * La interfaz gráfica no incorpora todas las funcionalidades por consola y viceversa, lo cual puede dar lugar a variaciones en la ejecución de las pruebas
 * No tiene mecanismos para esperar a que una página o pantalla haya terminado el proceso de pintado, por lo cual se debe fijar en el código tiempos de espera, que dependen del ambiente en el que se ejecutan las pruebas
+* No soporta multi-tabs
+* Su ejecución podría lanzarse de forma más sencilla
+* A veces pareciera ser muy frágil su interfaz de usuario, especialmente en Linux, donde no funciona el menú superior
+* Aunque los ejemplos que incluye por defecto son útiles, generan "ruido" en la interfaz
+
 
 ## Kraken
 
