@@ -27,9 +27,16 @@
 **Pros**
 * Posibilidad de implementar un lenguaje de especificación con el patrón Given-When-Then
 * Capacidad de realizar pruebas en paralelo en móviles y web
+* El hecho de poder escribir los pasos en un lenguaje "humano", facilita la creación y comprensión rápida de una prueba o escenario
 
 **Contras**
 * Escasa documentación, lo cual dificulta su uso
 * Una alta curva de aprendizaje, sobre todo si no se tiene conocimiento del lenguaje Ruby
 * Difícil configuración, especialmente cuando no se muestra el paso a paso completo, para cada sistema operativo
 * La ejecución de las pruebas es relativamente lenta
+* Demasiadas dependencias se deben instalar, tanto en Windows como en Linux
+* A veces es necesario ir al código fuente para entender lo que hace la aplicación
+* Las "guías" de instalación son incompletas, insuficientes, y no tienen una sección de preguntas o errores típicos
+* Pareciera ser un producto experimental, una versión Alpha, debido a su gran cantidad de pasos de instalación, configuración y uso
+* Su ejecución es lenta en general, requiere muchos recursos para un desempeño adecuado/óptimo, tal vez tiene que ver con su gran cantidad de dependencias o con Ruby
+
