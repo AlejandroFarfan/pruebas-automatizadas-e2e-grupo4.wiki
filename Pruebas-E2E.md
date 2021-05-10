@@ -38,5 +38,9 @@
 * A veces es necesario ir al código fuente para entender lo que hace la aplicación
 * Las "guías" de instalación son incompletas, insuficientes, y no tienen una sección de preguntas o errores típicos
 * Pareciera ser un producto experimental, una versión Alpha, debido a su gran cantidad de pasos de instalación, configuración y uso
-* Su ejecución es lenta en general, requiere muchos recursos para un desempeño adecuado/óptimo, tal vez tiene que ver con su gran cantidad de dependencias o con Ruby
-
+* Requiere muchos recursos para un desempeño adecuado/óptimo (al menos en Linux), tal vez tiene que ver con su gran cantidad de dependencias o con Ruby
+* En caso de necesitar soporte, no hay una comunidad que pueda colaborar, ni un Knowledge Base
+* Su repositorio en GitHub carece de información relevante en cuando a la creación de steps 
+* Se requiere conocer al menos lo mínimo de Ruby, Selenium Webdriver, Gherkin y Cucumber para un uso extensivo de la aplicación
+* Aunque la idea es buena, no ofrece una mayor flexibilidad que otras herramientas ya existentes (Cypress, Playwright)
+* No es una herramienta para principiantes en el mundo del desarrollo o _testing_
