@@ -2,10 +2,12 @@
 ## Resemble.js
 
 **Pros**
-* fasdf
+* Soporta tres navegadores: Chromium, Webkit y Firefox
+* Tiene un método integrado para comparar archivos de imagen
+* Facilidad de configuración de las opciones para el análisis y el output
 
 **Contras**
-* asf
+* No genera un reporte automático con los resultados, sino que toca codificarlo
 
 ## Backstop.js
 
