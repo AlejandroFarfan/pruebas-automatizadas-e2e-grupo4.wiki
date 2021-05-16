@@ -8,4 +8,5 @@
 * Oscar Ortiz - o.ortizf@uniandes.edu.co
 
 
-### [Pros y contras de las herramientas utilizadas](https://github.com/AlejandroFarfan/pruebas-automatizadas-e2e-grupo4/wiki/Pruebas-E2E)
+### [Pros y contras de las herramientas para E2E utilizadas](https://github.com/AlejandroFarfan/pruebas-automatizadas-e2e-grupo4/wiki/Pruebas-E2E)
+### [Pros y contras de las herramientas de VRT utilizadas](https://github.com/AlejandroFarfan/pruebas-automatizadas-e2e-grupo4/wiki/Pruebas-VRT)
