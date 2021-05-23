@@ -40,3 +40,8 @@
 **2. Pool de datos (pseudo) aleatorio dinámico:** Siete escenarios de creación de enlaces. Se llama a una (Mock) API de Mockaroo previamente configurada para obtener datos distintos en cada ejecución. En caso que haya un error en la obtención de información del API, se utiliza el archivo local (ver el punto anterior). En estos escenarios se emplean varios tipos de datos para probar la creación de registros, tales como: Texto anormal o peligroso, código JavaScript, cadenas de texto de más de 1.000 caracteres, URL.
 
 **3. Datos aleatorios:** Un escenario para agregar nuevos miembros. Los datos son generados en Faker al momento de la ejecución. Se obtienen datos de email "típico" y nombre y apellido, de forma tal que en condiciones normales pasen las pruebas. Es el escenario "ideal", el cual no debería fallar, y por este motivo se escogió el método aleatorio, con los límites establecidos por faker.
+
+### Pages
+**1. Pool de datos a-priori:** Los primeros diez escenarios utiliza datos generados previamente en los cuales se espera que los primeros 6 escenarios permitan la creación y modificación de una página (Page), mientras los últimos 4 escenarios contienen data que se encuentra fuera de los parámetros aceptados por ghost, por lo que debería fallar la creación de la página.
+
+**2. Datos aleatorios:** Se tienen 20 escenarios que generan datos aleatorios desde la librería faker, en cada escenario se va a realizar la generación de la data en el momento de ser invocado. En los primeros 10 escenarios se espera que la creación y modificación de la página sea exitosa, mientras los últimos 10 escenarios generan datos demasiado grandes, por lo que se espera que no se pueda realizar la creación de la página.
