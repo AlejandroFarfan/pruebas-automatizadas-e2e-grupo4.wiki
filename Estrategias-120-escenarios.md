@@ -16,3 +16,27 @@
 **2. Pool de datos (pseudo) aleatorio dinámico:** El quinto escenario de 'tag form test'. Antes de la ejecución de las pruebas, se crea un pool de 10 datos aleatorios creados con faker que contienen los campos  words (2 palabras), hexaDecimal (color hexadecimal de 6 digitos) y slug (2 palabras). Este pool es usado en el 5 escenario
 
 **3. Datos aleatorios:** los últimos 20 escenarios ejecutados de 'tag form test''. Para estos escenarios se generan los datos durante la ejecución de cada uno con faker. 
+
+### Navegación del sitio (Menús)
+
+1. Pool de datos a-priori: Dos escenarios de creación de enlaces. Un archivo json fue generado desde Mockaroo y almacenado localmente. Se intenta crear enlaces en los dos menús con espacios como contenido del campo texto y del campo enlace, obteniendo dicho "contenido" desde el archivo externo.
+
+2. Pool de datos (pseudo) aleatorio dinámico: Ocho escenarios de creación de enlaces. Se llama a una (Mock) API de Mockaroo previamente configurado para obtener datos distintos en cada ejecución. En caso que haya un error en la obtención de información del API, se utiliza el archivo local (ver el punto anterior). En estos escenarios se emplean varios tipos de datos para probar la creación de registros, tales como: Texto anormal o peligroso, código JavaScript, cadenas de texto de más de 1.000 caracteres, URL.
+
+3. Datos aleatorios: Dos escenarios de creación de enlaces. Los datos son generados en Faker al momento de la ejecución. Se obtienen datos de nombre y apellido, y de URL, de forma tal que en condiciones normales pasen las pruebas. Son los escenarios "ideales", los cuales no deberían fallar, y por ese motivo se escogió el método aleatorio, con los límites establecidos por faker.
+
+### Invitar Staff
+
+1. Pool de datos a-priori: Un escenario para invitar staff. Un archivo json fue generado desde Mockaroo y almacenado localmente. Se intenta enviar una invitación con espacios como contenido del campo email, obteniendo dicho "contenido" desde el archivo externo.
+
+2. Pool de datos (pseudo) aleatorio dinámico: Siete escenarios de creación de enlaces. Se llama a una (Mock) API de Mockaroo previamente configurado para obtener datos distintos en cada ejecución. En caso que haya un error en la obtención de información del API, se utiliza el archivo local (ver el punto anterior). En estos escenarios se emplean varios tipos de datos para probar la creación de registros, tales como: Texto anormal o peligroso, código JavaScript, cadenas de texto de más de 1.000 caracteres, URL.
+
+3. Datos aleatorios: Un escenario para invitar staff. Los datos son generados en Faker al momento de la ejecución. Se obtienen datos de email "típico", de forma tal que en condiciones normales pasen las pruebas. Es el escenario "ideal", el cual no debería fallar, y por este motivo se escogió el método aleatorio, con los límites establecidos por faker.
+
+### Nuevos miembros
+
+1. Pool de datos a-priori: Un escenario para agregar miembros. Un archivo json fue generado desde Mockaroo y almacenado localmente. Se intenta enviar una invitación con espacios como contenido del campo email y del campo nombre, obteniendo dicho "contenido" desde el archivo externo.
+
+2. Pool de datos (pseudo) aleatorio dinámico: Siete escenarios de creación de enlaces. Se llama a una (Mock) API de Mockaroo previamente configurada para obtener datos distintos en cada ejecución. En caso que haya un error en la obtención de información del API, se utiliza el archivo local (ver el punto anterior). En estos escenarios se emplean varios tipos de datos para probar la creación de registros, tales como: Texto anormal o peligroso, código JavaScript, cadenas de texto de más de 1.000 caracteres, URL.
+
+3. Datos aleatorios: Un escenario para agregar nuevos miembros. Los datos son generados en Faker al momento de la ejecución. Se obtienen datos de email "típico" y nombre y apellido, de forma tal que en condiciones normales pasen las pruebas. Es el escenario "ideal", el cual no debería fallar, y por este motivo se escogió el método aleatorio, con los límites establecidos por faker.
