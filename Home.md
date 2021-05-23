@@ -10,4 +10,4 @@
 
 ### [Pros y contras de las herramientas para E2E utilizadas](https://github.com/AlejandroFarfan/pruebas-automatizadas-e2e-grupo4/wiki/Pruebas-E2E)
 ### [Pros y contras de las herramientas de VRT utilizadas](https://github.com/AlejandroFarfan/pruebas-automatizadas-e2e-grupo4/wiki/Pruebas-VRT)
-### [Descripción de la aplicación de estrategias para generación de datos de prueba en 120 escenarios](https://github.com/AlejandroFarfan/pruebas-automatizadas-e2e-grupo4/wiki/Estrategias-120-escenarios)
+### [-Semana 7- Descripción de la aplicación de estrategias para generación de datos de prueba en 120 escenarios](https://github.com/AlejandroFarfan/pruebas-automatizadas-e2e-grupo4/wiki/Estrategias-120-escenarios)
